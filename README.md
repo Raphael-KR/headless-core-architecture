@@ -10,6 +10,34 @@ This is an idea file. It is designed to be copied into an AI coding agent such a
 
 Its purpose is to communicate the pattern. Your agent should adapt the exact services, authorization model, audit policy, CLI grammar, and interface boundaries to your application.
 
+## Why HCA?
+
+HCA turns an application from **a product that people can operate only through screens** into **a product that people and AI can operate through the same safe core**.
+
+AI agents such as Codex or Claude Code no longer need to click through a fragile GUI or modify a database directly. They invoke product capabilities through the same CLI available to human operators, while the core consistently enforces authorization, validation, business rules, and audit recording.
+
+HCA therefore provides a foundation for extending Codex or Claude Code from **tools that write code** into **tools that safely operate a product within the boundaries that the product allows**.
+
+| Conventional application | HCA application |
+|---|---|
+| Operational capabilities are trapped in the GUI | Operational capabilities are exposed through the core and CLI |
+| Agents click through screens | Agents invoke stable commands |
+| CLI, API, and GUI behavior can drift | Every interface uses the same core |
+| The model must remember safety rules | The core enforces authorization and safety rules |
+| Failures are difficult to reproduce | The same commands reproduce and verify behavior |
+| Each write path has different audit behavior | Every consequential write follows the same audit path |
+
+With HCA, an application can provide:
+
+- AI operation that is less sensitive to GUI changes;
+- reproducible commands shared by people and agents;
+- separate read-only and operational agent permissions;
+- reliable automation through `--json`, exit codes, and structured errors;
+- safer writes through dry-run behavior, explicit intent, and audit records;
+- less coupling to any one agent, GUI, or automation product.
+
+> HCA is not about giving AI more authority. It is about letting AI use only the capabilities that the product explicitly allows, inside one consistent policy and audit path.
+
 ## The problem
 
 Many applications accumulate business logic in several places:
